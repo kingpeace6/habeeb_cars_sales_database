@@ -12,7 +12,7 @@ An automated, macro-enabled Microsoft Excel workbook designed for managing car s
 - f
 ## form view
 ![form](https://github.com/kingpeace6/habeeb_cars_sales_database/blob/main/car_sales_form.png)
-## dataset
+## dataset used
 [dataset](https://github.com/kingpeace6/habeeb_cars_sales_database/blob/main/Habeeb_Data_Authormation_Form-database.xlsm)
 ---
 README.md
